@@ -1,0 +1,923 @@
+[
+  {
+    "skill_id": "incline_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "wall_pushup"
+    }
+  },
+  {
+    "skill_id": "pushup",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "incline_pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "knee_pushup"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "active_hang",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "dead_hang"
+    }
+  },
+  {
+    "skill_id": "scap_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "active_hang"
+    }
+  },
+  {
+    "skill_id": "split_squat",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "squat"
+    }
+  },
+  {
+    "skill_id": "single_leg_glute_bridge",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "glute_bridge"
+    }
+  },
+  {
+    "skill_id": "close_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pushup"
+    }
+  },
+  {
+    "skill_id": "diamond_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pushup"
+    }
+  },
+  {
+    "skill_id": "decline_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pushup"
+    }
+  },
+  {
+    "skill_id": "uneven_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pushup"
+    }
+  },
+  {
+    "skill_id": "archer_pushup",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "uneven_pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "decline_pushup"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "assisted_one_arm_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "archer_pushup"
+    }
+  },
+  {
+    "skill_id": "one_arm_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "assisted_one_arm_pushup"
+    }
+  },
+  {
+    "skill_id": "dip",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "support_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "straight_bar_dip",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "dip"
+    }
+  },
+  {
+    "skill_id": "ring_dip",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "dip"
+    }
+  },
+  {
+    "skill_id": "planche_lean",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "support_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "pseudo_planche_pushup",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "planche_lean"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "tuck_planche",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "planche_lean"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "pseudo_planche_pushup"
+            }
+          ]
+        },
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "frog_stand"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "support_hold"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "planche_lean"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "adv_tuck_planche",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "tuck_planche"
+    }
+  },
+  {
+    "skill_id": "straddle_planche",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "adv_tuck_planche"
+    }
+  },
+  {
+    "skill_id": "full_planche",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "straddle_planche"
+    }
+  },
+  {
+    "skill_id": "jackknife_pullup",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "body_row"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "dead_hang"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "half_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "jackknife_pullup"
+    }
+  },
+  {
+    "skill_id": "pullup",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "half_pullup"
+        },
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "body_row"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "scap_pullup"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "chest_to_bar",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pullup"
+    }
+  },
+  {
+    "skill_id": "high_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "chest_to_bar"
+    }
+  },
+  {
+    "skill_id": "explosive_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pullup"
+    }
+  },
+  {
+    "skill_id": "archer_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pullup"
+    }
+  },
+  {
+    "skill_id": "towel_assisted_oap",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "archer_pullup"
+    }
+  },
+  {
+    "skill_id": "assisted_oap",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "towel_assisted_oap"
+    }
+  },
+  {
+    "skill_id": "one_arm_pullup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "assisted_oap"
+    }
+  },
+  {
+    "skill_id": "kipping_muscle_up",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pullup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "dip"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "bar_muscle_up",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "high_pullup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "straight_bar_dip"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "strict_bar_muscle_up",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "bar_muscle_up"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "high_pullup"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "tuck_front_lever",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "active_hang"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "hollow_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "adv_tuck_front_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "tuck_front_lever"
+    }
+  },
+  {
+    "skill_id": "one_leg_front_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "adv_tuck_front_lever"
+    }
+  },
+  {
+    "skill_id": "straddle_front_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "adv_tuck_front_lever"
+    }
+  },
+  {
+    "skill_id": "full_front_lever",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "one_leg_front_lever"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "straddle_front_lever"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "skin_the_cat",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "dead_hang"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "support_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "german_hang",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "skin_the_cat"
+    }
+  },
+  {
+    "skill_id": "tuck_back_lever",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "skin_the_cat"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "german_hang"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "adv_tuck_back_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "tuck_back_lever"
+    }
+  },
+  {
+    "skill_id": "straddle_back_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "adv_tuck_back_lever"
+    }
+  },
+  {
+    "skill_id": "full_back_lever",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "straddle_back_lever"
+    }
+  },
+  {
+    "skill_id": "wall_handstand",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pike_hold"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "wrist_rock"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "chest_to_wall_handstand",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "wall_handstand"
+    }
+  },
+  {
+    "skill_id": "heel_pull",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "chest_to_wall_handstand"
+    }
+  },
+  {
+    "skill_id": "freestanding_handstand_10s",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "heel_pull"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "crow_pose"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "freestanding_handstand_30s",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "freestanding_handstand_10s"
+    }
+  },
+  {
+    "skill_id": "pike_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pushup"
+    }
+  },
+  {
+    "skill_id": "elevated_pike_pushup",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "pike_pushup"
+    }
+  },
+  {
+    "skill_id": "wall_hspu_partial",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "elevated_pike_pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "wall_handstand"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "wall_hspu",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "wall_hspu_partial"
+    }
+  },
+  {
+    "skill_id": "freestanding_hspu",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "wall_hspu"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "freestanding_handstand_30s"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "tuck_support",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "support_hold"
+    }
+  },
+  {
+    "skill_id": "tuck_lsit",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "tuck_support"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "seated_compression_lift"
+            }
+          ]
+        },
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "support_hold"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "hanging_knee_raise"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "one_leg_lsit",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "tuck_lsit"
+    }
+  },
+  {
+    "skill_id": "lsit",
+    "rule": {
+      "op": "or",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "one_leg_lsit"
+        },
+        {
+          "op": "and",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "tuck_lsit"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "seated_compression_lift"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "straddle_lsit",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "lsit"
+    }
+  },
+  {
+    "skill_id": "vsit",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "lsit"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "seated_compression_lift"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "manna",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "vsit"
+    }
+  },
+  {
+    "skill_id": "hanging_knee_raise",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "dead_hang"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "hollow_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "hanging_leg_raise",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "hanging_knee_raise"
+    }
+  },
+  {
+    "skill_id": "toes_to_bar",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "hanging_leg_raise"
+    }
+  },
+  {
+    "skill_id": "kneeling_ab_wheel",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "plank"
+    }
+  },
+  {
+    "skill_id": "full_ab_wheel",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "kneeling_ab_wheel"
+    }
+  },
+  {
+    "skill_id": "dragon_flag",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "hollow_hold"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "reverse_plank"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "press_to_handstand",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "freestanding_handstand_10s"
+        },
+        {
+          "op": "or",
+          "rules": [
+            {
+              "type": "skill_mastered",
+              "skill_id": "lsit"
+            },
+            {
+              "type": "skill_mastered",
+              "skill_id": "straddle_lsit"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "cossack_squat",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "squat"
+    }
+  },
+  {
+    "skill_id": "assisted_pistol",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "split_squat"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "deep_squat_hold"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "pistol_squat",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "assisted_pistol"
+    }
+  },
+  {
+    "skill_id": "shrimp_squat",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "split_squat"
+    }
+  },
+  {
+    "skill_id": "advanced_shrimp",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "shrimp_squat"
+    }
+  },
+  {
+    "skill_id": "skater_squat",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "split_squat"
+    }
+  },
+  {
+    "skill_id": "hamstring_slide",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "glute_bridge"
+    }
+  },
+  {
+    "skill_id": "assisted_nordic",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "hamstring_slide"
+    }
+  },
+  {
+    "skill_id": "negative_nordic",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "assisted_nordic"
+    }
+  },
+  {
+    "skill_id": "nordic_curl",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "negative_nordic"
+    }
+  },
+  {
+    "skill_id": "vertical_flag_prep",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pullup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "side_plank"
+        }
+      ]
+    }
+  },
+  {
+    "skill_id": "tuck_flag",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "vertical_flag_prep"
+    }
+  },
+  {
+    "skill_id": "adv_tuck_flag",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "tuck_flag"
+    }
+  },
+  {
+    "skill_id": "straddle_flag",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "adv_tuck_flag"
+    }
+  },
+  {
+    "skill_id": "human_flag",
+    "rule": {
+      "type": "skill_mastered",
+      "skill_id": "straddle_flag"
+    }
+  },
+  {
+    "skill_id": "elbow_lever",
+    "rule": {
+      "op": "and",
+      "rules": [
+        {
+          "type": "skill_mastered",
+          "skill_id": "pushup"
+        },
+        {
+          "type": "skill_mastered",
+          "skill_id": "wrist_rock"
+        }
+      ]
+    }
+  }
+]

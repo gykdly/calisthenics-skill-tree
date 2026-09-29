@@ -1,0 +1,1308 @@
+[
+  {
+    "skill_id": "wall_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "incline_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 15
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "knee_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 10
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "body_row",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 10
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "dead_hang",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 1,
+      "target": 30
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "active_hang",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 8
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "scap_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "scap_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "support_hold",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 1,
+      "target": 20
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "hollow_hold",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 1,
+      "target": 30
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "plank",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "side_plank",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds_each_side",
+      "sets": 1,
+      "target": 30
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "dead_bug",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "bird_dog",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 15
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "deep_squat_hold",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "glute_bridge",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "reverse_lunge",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pike_hold",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "wrist_rock",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "crow_pose",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "close_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "diamond_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "decline_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "uneven_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "archer_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "assisted_one_arm_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "one_arm_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "dip",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 5
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straight_bar_dip",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "ring_dip",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pseudo_planche_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "planche_lean",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "frog_stand",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_planche",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 3,
+      "target": 5
+    },
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "adv_tuck_planche",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straddle_planche",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "full_planche",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "jackknife_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "half_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps",
+      "sets": 3,
+      "target": 5
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "chinup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "close_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "chest_to_bar",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "high_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "explosive_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "archer_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "towel_assisted_oap",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "assisted_oap",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "one_arm_pullup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "kipping_muscle_up",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "bar_muscle_up",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "strict_bar_muscle_up",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_front_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 3,
+      "target": 8
+    },
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "adv_tuck_front_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "one_leg_front_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straddle_front_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "full_front_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "skin_the_cat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "german_hang",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_back_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "adv_tuck_back_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straddle_back_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "full_back_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "wall_handstand",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 1,
+      "target": 30
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "chest_to_wall_handstand",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "heel_pull",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "freestanding_handstand_10s",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "freestanding_handstand_30s",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pike_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "elevated_pike_pushup",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "wall_hspu_partial",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "wall_hspu",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "freestanding_hspu",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "press_to_handstand",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "seated_compression_lift",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_support",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_lsit",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 3,
+      "target": 10
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "one_leg_lsit",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "lsit",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "hold_seconds",
+      "sets": 3,
+      "target": 15
+    },
+    "source_ids": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straddle_lsit",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "vsit",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "manna",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "btgb",
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "hanging_knee_raise",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "hanging_leg_raise",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "toes_to_bar",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "kneeling_ab_wheel",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "full_ab_wheel",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "dragon_flag",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "split_squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "step_up",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "cossack_squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "assisted_pistol",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps_each_side",
+      "sets": 3,
+      "target": 8
+    },
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "pistol_squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": {
+      "mode": "reps_each_side",
+      "sets": 1,
+      "target": 5
+    },
+    "source_ids": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "shrimp_squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "advanced_shrimp",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "skater_squat",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "single_leg_glute_bridge",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "hamstring_slide",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "assisted_nordic",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "negative_nordic",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "nordic_curl",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "calf_raise",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "vertical_flag_prep",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "tuck_flag",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "adv_tuck_flag",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "straddle_flag",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "human_flag",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "elbow_lever",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "reverse_plank",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "og2",
+      "complete_calisthenics_2"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  },
+  {
+    "skill_id": "bridge",
+    "status": "draft_needs_verification",
+    "quality_required": true,
+    "candidate_gate": null,
+    "source_ids": [
+      "cc"
+    ],
+    "notes": "具体次数/秒数与动作质量标准需在 evidence audit 中逐条核证。"
+  }
+]

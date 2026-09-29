@@ -1,0 +1,33 @@
+[
+  {
+    "id": "og2",
+    "type": "book",
+    "title": "Overcoming Gravity, 2nd Edition",
+    "author": "Steven Low",
+    "use_for": ["difficulty", "progressions", "exercise classification"],
+    "public_companion": "https://docs.google.com/spreadsheets/d/19l4tVfdTJLheLMwZBYqcw1oeEBPRh8mxngqrCz2YnVg/"
+  },
+  {
+    "id": "btgb",
+    "type": "book",
+    "title": "Building the Gymnastic Body",
+    "author": "Christopher Sommer",
+    "use_for": ["planche", "front_lever", "back_lever", "static_strength"]
+  },
+  {
+    "id": "cc",
+    "type": "book",
+    "title": "Convict Conditioning",
+    "author": "Paul Wade",
+    "use_for": ["progressive_calisthenics", "mastery_gates", "push_pull_squat_leg_raise_hspu"],
+    "publisher_reference": "https://direct.dragondoor.com/"
+  },
+  {
+    "id": "complete_calisthenics_2",
+    "type": "book",
+    "title": "Complete Calisthenics, Second Edition",
+    "author": "Ashley Kalym",
+    "use_for": ["broad_skill_library", "progressions", "advanced_skills"],
+    "publisher_reference": "https://www.penguinrandomhouse.com/books/608717/complete-calisthenics-second-edition-by-ashley-kalym/"
+  }
+]

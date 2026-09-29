@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/calisthenics-skill.schema.json",
+  "title": "Calisthenics Skill",
+  "type": "object",
+  "required": ["id","name_zh","name_en","domain","role","tier","attributes","equipment","sensitivity_flags","source_tags"],
+  "properties": {
+    "id": {"type":"string","pattern":"^[a-z0-9_]+$"},
+    "name_zh": {"type":"string","minLength":1},
+    "name_en": {"type":"string","minLength":1},
+    "domain": {"type":"string"},
+    "role": {"enum":["foundation","main","side","support","milestone"]},
+    "tier": {"type":"integer","minimum":0,"maximum":20},
+    "attributes": {"type":"array","items":{"type":"string"},"uniqueItems":true},
+    "equipment": {"type":"array","items":{"type":"string"},"uniqueItems":true},
+    "sensitivity_flags": {"type":"array","items":{"type":"string"},"uniqueItems":true},
+    "source_tags": {"type":"array","items":{"type":"string"},"uniqueItems":true}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "horizontal_push",
+    "name_zh": "水平推力"
+  },
+  {
+    "id": "vertical_push",
+    "name_zh": "垂直推力"
+  },
+  {
+    "id": "horizontal_pull",
+    "name_zh": "水平拉力"
+  },
+  {
+    "id": "vertical_pull",
+    "name_zh": "垂直拉力"
+  },
+  {
+    "id": "straight_arm_push",
+    "name_zh": "直臂推力"
+  },
+  {
+    "id": "straight_arm_pull",
+    "name_zh": "直臂拉力"
+  },
+  {
+    "id": "straight_arm_support",
+    "name_zh": "直臂支撑"
+  },
+  {
+    "id": "scapular_control",
+    "name_zh": "肩胛控制"
+  },
+  {
+    "id": "compression",
+    "name_zh": "核心压缩"
+  },
+  {
+    "id": "core_anti_extension",
+    "name_zh": "核心抗伸展"
+  },
+  {
+    "id": "core_control",
+    "name_zh": "躯干控制"
+  },
+  {
+    "id": "lateral_core",
+    "name_zh": "侧向核心"
+  },
+  {
+    "id": "balance_inversion",
+    "name_zh": "倒立平衡"
+  },
+  {
+    "id": "single_leg_strength",
+    "name_zh": "单腿力量"
+  },
+  {
+    "id": "posterior_chain",
+    "name_zh": "后链"
+  },
+  {
+    "id": "hamstring_strength",
+    "name_zh": "腘绳肌力量"
+  },
+  {
+    "id": "ankle_mobility",
+    "name_zh": "踝背屈/踝活动度"
+  },
+  {
+    "id": "hip_mobility",
+    "name_zh": "髋活动度"
+  },
+  {
+    "id": "wrist_capacity",
+    "name_zh": "手腕承重适应"
+  },
+  {
+    "id": "explosive_pull",
+    "name_zh": "爆发拉力"
+  },
+  {
+    "id": "unilateral_push",
+    "name_zh": "单侧推力"
+  },
+  {
+    "id": "unilateral_pull",
+    "name_zh": "单侧拉力"
+  },
+  {
+    "id": "grip",
+    "name_zh": "握力"
+  },
+  {
+    "id": "line_control",
+    "name_zh": "身体线条控制"
+  }
+]

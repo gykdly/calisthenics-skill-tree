@@ -1,0 +1,2150 @@
+[
+  {
+    "id": "wall_pushup",
+    "name_zh": "墙壁俯卧撑",
+    "name_en": "Wall Push-Up",
+    "domain": "push",
+    "role": "foundation",
+    "tier": 0,
+    "attributes": [
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "incline_pushup",
+    "name_zh": "上斜俯卧撑",
+    "name_en": "Incline Push-Up",
+    "domain": "push",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "knee_pushup",
+    "name_zh": "跪姿俯卧撑",
+    "name_en": "Knee Push-Up",
+    "domain": "push",
+    "role": "side",
+    "tier": 1,
+    "attributes": [
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "pushup",
+    "name_zh": "标准俯卧撑",
+    "name_en": "Push-Up",
+    "domain": "push",
+    "role": "foundation",
+    "tier": 2,
+    "attributes": [
+      "horizontal_push",
+      "scapular_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "body_row",
+    "name_zh": "澳式划船",
+    "name_en": "Body Row",
+    "domain": "pull",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "horizontal_pull",
+      "scapular_control"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "dead_hang",
+    "name_zh": "悬垂",
+    "name_en": "Dead Hang",
+    "domain": "pull",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "grip",
+      "shoulder_tolerance"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "active_hang",
+    "name_zh": "主动悬垂",
+    "name_en": "Active Hang",
+    "domain": "pull",
+    "role": "foundation",
+    "tier": 2,
+    "attributes": [
+      "scapular_control",
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "scap_pullup",
+    "name_zh": "肩胛引体",
+    "name_en": "Scapular Pull-Up",
+    "domain": "pull",
+    "role": "support",
+    "tier": 2,
+    "attributes": [
+      "scapular_control",
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "scap_pushup",
+    "name_zh": "肩胛俯卧撑",
+    "name_en": "Scapular Push-Up",
+    "domain": "push",
+    "role": "support",
+    "tier": 1,
+    "attributes": [
+      "scapular_control",
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "support_hold",
+    "name_zh": "直臂支撑",
+    "name_en": "Support Hold",
+    "domain": "support",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "straight_arm_support",
+      "shoulder_stability"
+    ],
+    "equipment": [
+      "parallettes_optional"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "hollow_hold",
+    "name_zh": "Hollow Hold",
+    "name_en": "Hollow Hold",
+    "domain": "core",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "core_anti_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "plank",
+    "name_zh": "平板支撑",
+    "name_en": "Plank",
+    "domain": "core",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "core_anti_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "side_plank",
+    "name_zh": "侧桥",
+    "name_en": "Side Plank",
+    "domain": "core",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "core_lateral"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "dead_bug",
+    "name_zh": "Dead Bug",
+    "name_en": "Dead Bug",
+    "domain": "core",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "core_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "bird_dog",
+    "name_zh": "Bird Dog",
+    "name_en": "Bird Dog",
+    "domain": "core",
+    "role": "support",
+    "tier": 1,
+    "attributes": [
+      "core_control",
+      "cross_body_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "squat",
+    "name_zh": "标准深蹲",
+    "name_en": "Bodyweight Squat",
+    "domain": "legs",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "bilateral_leg_strength",
+      "ankle_mobility"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "deep_squat_hold",
+    "name_zh": "深蹲静止",
+    "name_en": "Deep Squat Hold",
+    "domain": "mobility",
+    "role": "support",
+    "tier": 1,
+    "attributes": [
+      "ankle_mobility",
+      "hip_mobility"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "glute_bridge",
+    "name_zh": "臀桥",
+    "name_en": "Glute Bridge",
+    "domain": "legs",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "posterior_chain",
+      "hip_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "reverse_lunge",
+    "name_zh": "反向弓步",
+    "name_en": "Reverse Lunge",
+    "domain": "legs",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "pike_hold",
+    "name_zh": "Pike 支撑",
+    "name_en": "Pike Hold",
+    "domain": "handstand",
+    "role": "foundation",
+    "tier": 1,
+    "attributes": [
+      "vertical_push",
+      "inversion_preparation"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "wrist_rock",
+    "name_zh": "手腕前倾适应",
+    "name_en": "Wrist Rock / Lean",
+    "domain": "mobility",
+    "role": "support",
+    "tier": 1,
+    "attributes": [
+      "wrist_capacity"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "crow_pose",
+    "name_zh": "乌鸦式",
+    "name_en": "Crow Pose",
+    "domain": "handstand",
+    "role": "side",
+    "tier": 2,
+    "attributes": [
+      "balance",
+      "wrist_capacity",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "close_pushup",
+    "name_zh": "窄距俯卧撑",
+    "name_en": "Close Push-Up",
+    "domain": "push",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "horizontal_push",
+      "triceps"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc",
+      "og2"
+    ]
+  },
+  {
+    "id": "diamond_pushup",
+    "name_zh": "钻石俯卧撑",
+    "name_en": "Diamond Push-Up",
+    "domain": "push",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "horizontal_push",
+      "triceps"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "decline_pushup",
+    "name_zh": "下斜俯卧撑",
+    "name_en": "Decline Push-Up",
+    "domain": "push",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "horizontal_push",
+      "vertical_push_transfer"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "uneven_pushup",
+    "name_zh": "偏重俯卧撑",
+    "name_en": "Uneven Push-Up",
+    "domain": "push",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "unilateral_push",
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc"
+    ]
+  },
+  {
+    "id": "archer_pushup",
+    "name_zh": "弓箭手俯卧撑",
+    "name_en": "Archer Push-Up",
+    "domain": "push",
+    "role": "side",
+    "tier": 5,
+    "attributes": [
+      "unilateral_push",
+      "horizontal_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "assisted_one_arm_pushup",
+    "name_zh": "辅助单臂俯卧撑",
+    "name_en": "Assisted One-Arm Push-Up",
+    "domain": "push",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "unilateral_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "one_arm_pushup",
+    "name_zh": "单臂俯卧撑",
+    "name_en": "One-Arm Push-Up",
+    "domain": "push",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "unilateral_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "dip",
+    "name_zh": "双杠臂屈伸",
+    "name_en": "Dip",
+    "domain": "push",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "vertical_push",
+      "shoulder_stability"
+    ],
+    "equipment": [
+      "parallel_bars"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "straight_bar_dip",
+    "name_zh": "单杠臂屈伸",
+    "name_en": "Straight-Bar Dip",
+    "domain": "push",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "vertical_push",
+      "bar_support"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "ring_dip",
+    "name_zh": "吊环臂屈伸",
+    "name_en": "Ring Dip",
+    "domain": "push",
+    "role": "side",
+    "tier": 6,
+    "attributes": [
+      "vertical_push",
+      "ring_stability"
+    ],
+    "equipment": [
+      "rings"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "pseudo_planche_pushup",
+    "name_zh": "伪俄挺俯卧撑",
+    "name_en": "Pseudo Planche Push-Up",
+    "domain": "planche",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "straight_arm_push_transfer",
+      "horizontal_push",
+      "wrist_capacity"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "planche_lean",
+    "name_zh": "俄挺前倾",
+    "name_en": "Planche Lean",
+    "domain": "planche",
+    "role": "support",
+    "tier": 4,
+    "attributes": [
+      "straight_arm_push",
+      "scapular_protraction",
+      "wrist_capacity"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "wrist_high_demand"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "frog_stand",
+    "name_zh": "蛙式支撑",
+    "name_en": "Frog Stand",
+    "domain": "planche",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "balance",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_planche",
+    "name_zh": "团身俄挺",
+    "name_en": "Tuck Planche",
+    "domain": "planche",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "straight_arm_push",
+      "scapular_protraction"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "wrist_high_demand"
+    ],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "adv_tuck_planche",
+    "name_zh": "进阶团身俄挺",
+    "name_en": "Advanced Tuck Planche",
+    "domain": "planche",
+    "role": "main",
+    "tier": 7,
+    "attributes": [
+      "straight_arm_push",
+      "core_anti_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "wrist_high_demand"
+    ],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "straddle_planche",
+    "name_zh": "分腿俄挺",
+    "name_en": "Straddle Planche",
+    "domain": "planche",
+    "role": "main",
+    "tier": 8,
+    "attributes": [
+      "straight_arm_push",
+      "core_anti_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "wrist_high_demand"
+    ],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "full_planche",
+    "name_zh": "全俄挺",
+    "name_en": "Full Planche",
+    "domain": "planche",
+    "role": "milestone",
+    "tier": 9,
+    "attributes": [
+      "straight_arm_push",
+      "core_anti_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "wrist_high_demand"
+    ],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "jackknife_pullup",
+    "name_zh": "折刀引体",
+    "name_en": "Jackknife Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 2,
+    "attributes": [
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc"
+    ]
+  },
+  {
+    "id": "half_pullup",
+    "name_zh": "半程引体",
+    "name_en": "Half Pull-Up",
+    "domain": "pull",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc"
+    ]
+  },
+  {
+    "id": "pullup",
+    "name_zh": "标准引体向上",
+    "name_en": "Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "vertical_pull",
+      "scapular_control",
+      "grip"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "chinup",
+    "name_zh": "反手引体向上",
+    "name_en": "Chin-Up",
+    "domain": "pull",
+    "role": "side",
+    "tier": 4,
+    "attributes": [
+      "vertical_pull",
+      "biceps"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "close_pullup",
+    "name_zh": "窄距引体",
+    "name_en": "Close Pull-Up",
+    "domain": "pull",
+    "role": "side",
+    "tier": 5,
+    "attributes": [
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc"
+    ]
+  },
+  {
+    "id": "chest_to_bar",
+    "name_zh": "胸碰杠引体",
+    "name_en": "Chest-to-Bar Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "vertical_pull",
+      "upper_back"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "high_pullup",
+    "name_zh": "高拉引体",
+    "name_en": "High Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "explosive_pull",
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "explosive_pullup",
+    "name_zh": "爆发引体",
+    "name_en": "Explosive Pull-Up",
+    "domain": "pull",
+    "role": "side",
+    "tier": 6,
+    "attributes": [
+      "explosive_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "archer_pullup",
+    "name_zh": "弓箭手引体",
+    "name_en": "Archer Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "unilateral_pull",
+      "vertical_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "towel_assisted_oap",
+    "name_zh": "毛巾辅助单臂引体",
+    "name_en": "Towel-Assisted One-Arm Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 7,
+    "attributes": [
+      "unilateral_pull"
+    ],
+    "equipment": [
+      "bar",
+      "towel"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "assisted_oap",
+    "name_zh": "辅助单臂引体",
+    "name_en": "Assisted One-Arm Pull-Up",
+    "domain": "pull",
+    "role": "main",
+    "tier": 8,
+    "attributes": [
+      "unilateral_pull"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "one_arm_pullup",
+    "name_zh": "单臂引体向上",
+    "name_en": "One-Arm Pull-Up",
+    "domain": "pull",
+    "role": "milestone",
+    "tier": 9,
+    "attributes": [
+      "unilateral_pull",
+      "grip"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc",
+      "og2"
+    ]
+  },
+  {
+    "id": "kipping_muscle_up",
+    "name_zh": "借力双力臂",
+    "name_en": "Kipping Muscle-Up",
+    "domain": "hybrid",
+    "role": "side",
+    "tier": 6,
+    "attributes": [
+      "explosive_pull",
+      "transition",
+      "bar_support"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "bar_muscle_up",
+    "name_zh": "双力臂",
+    "name_en": "Bar Muscle-Up",
+    "domain": "hybrid",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "explosive_pull",
+      "transition",
+      "vertical_push"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "strict_bar_muscle_up",
+    "name_zh": "严格双力臂",
+    "name_en": "Strict Bar Muscle-Up",
+    "domain": "hybrid",
+    "role": "milestone",
+    "tier": 8,
+    "attributes": [
+      "explosive_pull",
+      "transition",
+      "vertical_push"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_front_lever",
+    "name_zh": "团身前水平",
+    "name_en": "Tuck Front Lever",
+    "domain": "front_lever",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "straight_arm_pull",
+      "scapular_depression",
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "adv_tuck_front_lever",
+    "name_zh": "进阶团身前水平",
+    "name_en": "Advanced Tuck Front Lever",
+    "domain": "front_lever",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "straight_arm_pull",
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "one_leg_front_lever",
+    "name_zh": "单腿前水平",
+    "name_en": "One-Leg Front Lever",
+    "domain": "front_lever",
+    "role": "main",
+    "tier": 7,
+    "attributes": [
+      "straight_arm_pull",
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "straddle_front_lever",
+    "name_zh": "分腿前水平",
+    "name_en": "Straddle Front Lever",
+    "domain": "front_lever",
+    "role": "main",
+    "tier": 7,
+    "attributes": [
+      "straight_arm_pull",
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "full_front_lever",
+    "name_zh": "全前水平",
+    "name_en": "Full Front Lever",
+    "domain": "front_lever",
+    "role": "milestone",
+    "tier": 8,
+    "attributes": [
+      "straight_arm_pull",
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "skin_the_cat",
+    "name_zh": "Skin the Cat",
+    "name_en": "Skin the Cat",
+    "domain": "back_lever",
+    "role": "main",
+    "tier": 3,
+    "attributes": [
+      "shoulder_extension_control",
+      "straight_arm_pull"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "german_hang",
+    "name_zh": "德式悬垂",
+    "name_en": "German Hang",
+    "domain": "back_lever",
+    "role": "support",
+    "tier": 3,
+    "attributes": [
+      "shoulder_extension_tolerance"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [
+      "shoulder_high_demand"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_back_lever",
+    "name_zh": "团身后水平",
+    "name_en": "Tuck Back Lever",
+    "domain": "back_lever",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "straight_arm_pull",
+      "shoulder_extension_control"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "adv_tuck_back_lever",
+    "name_zh": "进阶团身后水平",
+    "name_en": "Advanced Tuck Back Lever",
+    "domain": "back_lever",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "straight_arm_pull",
+      "shoulder_extension_control"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "straddle_back_lever",
+    "name_zh": "分腿后水平",
+    "name_en": "Straddle Back Lever",
+    "domain": "back_lever",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "straight_arm_pull",
+      "shoulder_extension_control"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "full_back_lever",
+    "name_zh": "全后水平",
+    "name_en": "Full Back Lever",
+    "domain": "back_lever",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "straight_arm_pull",
+      "shoulder_extension_control"
+    ],
+    "equipment": [
+      "rings_or_bar"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "wall_handstand",
+    "name_zh": "靠墙倒立",
+    "name_en": "Wall Handstand",
+    "domain": "handstand",
+    "role": "main",
+    "tier": 3,
+    "attributes": [
+      "balance_inversion",
+      "shoulder_stability",
+      "wrist_capacity"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "chest_to_wall_handstand",
+    "name_zh": "面墙倒立",
+    "name_en": "Chest-to-Wall Handstand",
+    "domain": "handstand",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "balance_inversion",
+      "line_control",
+      "shoulder_stability"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "heel_pull",
+    "name_zh": "脚跟离墙控制",
+    "name_en": "Heel Pull",
+    "domain": "handstand",
+    "role": "support",
+    "tier": 4,
+    "attributes": [
+      "balance_inversion",
+      "line_control"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "freestanding_handstand_10s",
+    "name_zh": "自由倒立 10秒",
+    "name_en": "Freestanding Handstand 10s",
+    "domain": "handstand",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "balance_inversion",
+      "line_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "freestanding_handstand_30s",
+    "name_zh": "自由倒立 30秒",
+    "name_en": "Freestanding Handstand 30s",
+    "domain": "handstand",
+    "role": "milestone",
+    "tier": 6,
+    "attributes": [
+      "balance_inversion",
+      "line_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "pike_pushup",
+    "name_zh": "Pike 俯卧撑",
+    "name_en": "Pike Push-Up",
+    "domain": "handstand_push",
+    "role": "main",
+    "tier": 3,
+    "attributes": [
+      "vertical_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "elevated_pike_pushup",
+    "name_zh": "高位 Pike 俯卧撑",
+    "name_en": "Elevated Pike Push-Up",
+    "domain": "handstand_push",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "vertical_push"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "wall_hspu_partial",
+    "name_zh": "靠墙半程倒立撑",
+    "name_en": "Partial Wall HSPU",
+    "domain": "handstand_push",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "vertical_push",
+      "inversion_strength"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "wall_hspu",
+    "name_zh": "靠墙倒立撑",
+    "name_en": "Wall Handstand Push-Up",
+    "domain": "handstand_push",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "vertical_push",
+      "inversion_strength"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "freestanding_hspu",
+    "name_zh": "自由倒立撑",
+    "name_en": "Freestanding Handstand Push-Up",
+    "domain": "handstand_push",
+    "role": "milestone",
+    "tier": 8,
+    "attributes": [
+      "vertical_push",
+      "balance_inversion",
+      "inversion_strength"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "press_to_handstand",
+    "name_zh": "压起倒立",
+    "name_en": "Press to Handstand",
+    "domain": "hybrid",
+    "role": "milestone",
+    "tier": 8,
+    "attributes": [
+      "compression",
+      "straight_arm_support",
+      "balance_inversion",
+      "hip_mobility"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "seated_compression_lift",
+    "name_zh": "坐姿压缩抬腿",
+    "name_en": "Seated Compression Lift",
+    "domain": "core",
+    "role": "support",
+    "tier": 2,
+    "attributes": [
+      "compression",
+      "hip_flexor_strength"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_support",
+    "name_zh": "团身支撑",
+    "name_en": "Tuck Support",
+    "domain": "core",
+    "role": "main",
+    "tier": 2,
+    "attributes": [
+      "straight_arm_support",
+      "compression"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_lsit",
+    "name_zh": "团身 L-Sit",
+    "name_en": "Tuck L-Sit",
+    "domain": "core",
+    "role": "main",
+    "tier": 3,
+    "attributes": [
+      "compression",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "one_leg_lsit",
+    "name_zh": "单腿 L-Sit",
+    "name_en": "One-Leg L-Sit",
+    "domain": "core",
+    "role": "side",
+    "tier": 4,
+    "attributes": [
+      "compression",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "lsit",
+    "name_zh": "L-Sit",
+    "name_en": "L-Sit",
+    "domain": "core",
+    "role": "milestone",
+    "tier": 5,
+    "attributes": [
+      "compression",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "straddle_lsit",
+    "name_zh": "分腿 L-Sit",
+    "name_en": "Straddle L-Sit",
+    "domain": "core",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "compression",
+      "straight_arm_support",
+      "hip_mobility"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "vsit",
+    "name_zh": "V-Sit",
+    "name_en": "V-Sit",
+    "domain": "core",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "compression",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "manna",
+    "name_zh": "Manna",
+    "name_en": "Manna",
+    "domain": "core",
+    "role": "milestone",
+    "tier": 9,
+    "attributes": [
+      "compression",
+      "shoulder_extension_strength",
+      "straight_arm_support"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "btgb",
+      "og2"
+    ]
+  },
+  {
+    "id": "hanging_knee_raise",
+    "name_zh": "悬垂屈膝举腿",
+    "name_en": "Hanging Knee Raise",
+    "domain": "core",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "compression",
+      "grip"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "hanging_leg_raise",
+    "name_zh": "悬垂直腿举腿",
+    "name_en": "Hanging Leg Raise",
+    "domain": "core",
+    "role": "side",
+    "tier": 5,
+    "attributes": [
+      "compression",
+      "grip"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "toes_to_bar",
+    "name_zh": "脚碰杠",
+    "name_en": "Toes-to-Bar",
+    "domain": "core",
+    "role": "side",
+    "tier": 6,
+    "attributes": [
+      "compression",
+      "grip"
+    ],
+    "equipment": [
+      "bar"
+    ],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "kneeling_ab_wheel",
+    "name_zh": "跪姿健腹轮",
+    "name_en": "Kneeling Ab Wheel",
+    "domain": "core",
+    "role": "side",
+    "tier": 4,
+    "attributes": [
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "ab_wheel"
+    ],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "full_ab_wheel",
+    "name_zh": "站姿健腹轮",
+    "name_en": "Full Ab Wheel",
+    "domain": "core",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "core_anti_extension"
+    ],
+    "equipment": [
+      "ab_wheel"
+    ],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "dragon_flag",
+    "name_zh": "龙旗",
+    "name_en": "Dragon Flag",
+    "domain": "core",
+    "role": "milestone",
+    "tier": 7,
+    "attributes": [
+      "core_anti_extension",
+      "posterior_chain_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "og2"
+    ]
+  },
+  {
+    "id": "split_squat",
+    "name_zh": "分腿蹲",
+    "name_en": "Split Squat",
+    "domain": "legs",
+    "role": "main",
+    "tier": 2,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "step_up",
+    "name_zh": "台阶上步",
+    "name_en": "Step-Up",
+    "domain": "legs",
+    "role": "side",
+    "tier": 2,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [
+      "box"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "cossack_squat",
+    "name_zh": "哥萨克深蹲",
+    "name_en": "Cossack Squat",
+    "domain": "legs",
+    "role": "side",
+    "tier": 3,
+    "attributes": [
+      "single_leg_strength",
+      "hip_mobility"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "assisted_pistol",
+    "name_zh": "辅助手枪蹲",
+    "name_en": "Assisted Pistol Squat",
+    "domain": "legs",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "single_leg_strength",
+      "ankle_mobility",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "pistol_squat",
+    "name_zh": "手枪蹲",
+    "name_en": "Pistol Squat",
+    "domain": "legs",
+    "role": "milestone",
+    "tier": 5,
+    "attributes": [
+      "single_leg_strength",
+      "ankle_mobility",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "cc",
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "shrimp_squat",
+    "name_zh": "虾式深蹲",
+    "name_en": "Shrimp Squat",
+    "domain": "legs",
+    "role": "side",
+    "tier": 5,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "advanced_shrimp",
+    "name_zh": "进阶虾式深蹲",
+    "name_en": "Advanced Shrimp Squat",
+    "domain": "legs",
+    "role": "side",
+    "tier": 6,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "skater_squat",
+    "name_zh": "滑冰蹲",
+    "name_en": "Skater Squat",
+    "domain": "legs",
+    "role": "side",
+    "tier": 4,
+    "attributes": [
+      "single_leg_strength",
+      "balance"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "single_leg_glute_bridge",
+    "name_zh": "单腿臀桥",
+    "name_en": "Single-Leg Glute Bridge",
+    "domain": "legs",
+    "role": "main",
+    "tier": 2,
+    "attributes": [
+      "posterior_chain",
+      "single_leg_strength"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "hamstring_slide",
+    "name_zh": "滑动腿弯举",
+    "name_en": "Hamstring Slide",
+    "domain": "legs",
+    "role": "main",
+    "tier": 3,
+    "attributes": [
+      "hamstring_strength",
+      "posterior_chain"
+    ],
+    "equipment": [
+      "sliders"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "assisted_nordic",
+    "name_zh": "辅助 Nordic",
+    "name_en": "Assisted Nordic Curl",
+    "domain": "legs",
+    "role": "main",
+    "tier": 4,
+    "attributes": [
+      "hamstring_strength"
+    ],
+    "equipment": [
+      "anchor"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "negative_nordic",
+    "name_zh": "Nordic 离心",
+    "name_en": "Negative Nordic Curl",
+    "domain": "legs",
+    "role": "main",
+    "tier": 5,
+    "attributes": [
+      "hamstring_strength"
+    ],
+    "equipment": [
+      "anchor"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "nordic_curl",
+    "name_zh": "Nordic Curl",
+    "name_en": "Nordic Curl",
+    "domain": "legs",
+    "role": "milestone",
+    "tier": 6,
+    "attributes": [
+      "hamstring_strength"
+    ],
+    "equipment": [
+      "anchor"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2"
+    ]
+  },
+  {
+    "id": "calf_raise",
+    "name_zh": "单腿提踵",
+    "name_en": "Single-Leg Calf Raise",
+    "domain": "legs",
+    "role": "side",
+    "tier": 2,
+    "attributes": [
+      "calf_strength",
+      "ankle_capacity"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "vertical_flag_prep",
+    "name_zh": "旗帜垂直准备",
+    "name_en": "Vertical Flag Prep",
+    "domain": "human_flag",
+    "role": "support",
+    "tier": 4,
+    "attributes": [
+      "lateral_core",
+      "push_pull_coordination"
+    ],
+    "equipment": [
+      "pole"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "tuck_flag",
+    "name_zh": "团身人体旗帜",
+    "name_en": "Tuck Human Flag",
+    "domain": "human_flag",
+    "role": "main",
+    "tier": 6,
+    "attributes": [
+      "lateral_core",
+      "push_pull_coordination"
+    ],
+    "equipment": [
+      "pole"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "adv_tuck_flag",
+    "name_zh": "进阶团身旗帜",
+    "name_en": "Advanced Tuck Human Flag",
+    "domain": "human_flag",
+    "role": "main",
+    "tier": 7,
+    "attributes": [
+      "lateral_core",
+      "push_pull_coordination"
+    ],
+    "equipment": [
+      "pole"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "straddle_flag",
+    "name_zh": "分腿人体旗帜",
+    "name_en": "Straddle Human Flag",
+    "domain": "human_flag",
+    "role": "main",
+    "tier": 8,
+    "attributes": [
+      "lateral_core",
+      "push_pull_coordination"
+    ],
+    "equipment": [
+      "pole"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "human_flag",
+    "name_zh": "人体旗帜",
+    "name_en": "Human Flag",
+    "domain": "human_flag",
+    "role": "milestone",
+    "tier": 9,
+    "attributes": [
+      "lateral_core",
+      "push_pull_coordination"
+    ],
+    "equipment": [
+      "pole"
+    ],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "elbow_lever",
+    "name_zh": "肘水平",
+    "name_en": "Elbow Lever",
+    "domain": "misc",
+    "role": "side",
+    "tier": 4,
+    "attributes": [
+      "balance",
+      "core_control",
+      "wrist_capacity"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "reverse_plank",
+    "name_zh": "反向平板",
+    "name_en": "Reverse Plank",
+    "domain": "misc",
+    "role": "side",
+    "tier": 2,
+    "attributes": [
+      "posterior_chain",
+      "shoulder_extension_control"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [],
+    "source_tags": [
+      "og2",
+      "complete_calisthenics_2"
+    ]
+  },
+  {
+    "id": "bridge",
+    "name_zh": "桥",
+    "name_en": "Bridge",
+    "domain": "misc",
+    "role": "side",
+    "tier": 5,
+    "attributes": [
+      "spinal_extension_control",
+      "shoulder_flexion",
+      "hip_extension"
+    ],
+    "equipment": [],
+    "sensitivity_flags": [
+      "lumbar_symptom_sensitive"
+    ],
+    "source_tags": [
+      "cc"
+    ]
+  }
+]

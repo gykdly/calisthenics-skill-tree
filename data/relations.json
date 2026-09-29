@@ -1,0 +1,97 @@
+[
+  {
+    "from": "dead_bug",
+    "to": "tuck_lsit",
+    "type": "alternative_route_support",
+    "note": "为腰椎敏感用户提供地面核心控制路线"
+  },
+  {
+    "from": "bird_dog",
+    "to": "tuck_lsit",
+    "type": "alternative_route_support",
+    "note": "躯干控制支线；不是硬前置"
+  },
+  {
+    "from": "seated_compression_lift",
+    "to": "lsit",
+    "type": "support"
+  },
+  {
+    "from": "hanging_leg_raise",
+    "to": "lsit",
+    "type": "support",
+    "note": "可选，不作为唯一前置"
+  },
+  {
+    "from": "hanging_leg_raise",
+    "to": "seated_compression_lift",
+    "type": "route_alternative",
+    "note": "都可服务核心压缩能力，但并非动作等价"
+  },
+  {
+    "from": "side_plank",
+    "to": "human_flag",
+    "type": "support"
+  },
+  {
+    "from": "full_back_lever",
+    "to": "full_planche",
+    "type": "support",
+    "note": "体操直臂力量相关，不设为硬前置"
+  },
+  {
+    "from": "lsit",
+    "to": "press_to_handstand",
+    "type": "support"
+  },
+  {
+    "from": "vsit",
+    "to": "press_to_handstand",
+    "type": "support"
+  },
+  {
+    "from": "pullup",
+    "to": "tuck_front_lever",
+    "type": "support"
+  },
+  {
+    "from": "scap_pullup",
+    "to": "tuck_front_lever",
+    "type": "support"
+  },
+  {
+    "from": "straight_bar_dip",
+    "to": "bar_muscle_up",
+    "type": "support"
+  },
+  {
+    "from": "chest_to_bar",
+    "to": "bar_muscle_up",
+    "type": "support"
+  },
+  {
+    "from": "crow_pose",
+    "to": "freestanding_handstand_10s",
+    "type": "side_path"
+  },
+  {
+    "from": "diamond_pushup",
+    "to": "one_arm_pushup",
+    "type": "side_path"
+  },
+  {
+    "from": "cossack_squat",
+    "to": "pistol_squat",
+    "type": "support"
+  },
+  {
+    "from": "skater_squat",
+    "to": "pistol_squat",
+    "type": "side_path"
+  },
+  {
+    "from": "reverse_lunge",
+    "to": "assisted_pistol",
+    "type": "support"
+  }
+]
